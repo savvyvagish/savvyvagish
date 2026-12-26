@@ -1,31 +1,17 @@
-# Hi, I’m Vagish Shandilya 👋
+# Hi, I'm Vagish 💻
 
-I like understanding how things work. software, systems, servers, and the internet itself.
+I'm a CS student from Noida, class of '29. I like making small apps for problems I run into myself, and I learn most things by building them.
 
-Some days I’m building an app,    
-some days I’m setting up servers or domains,
-some days I’m messing with Linux.
+### Things I've made
 
-I’m not focused on one path right now, just exploring, breaking things, fixing them, and learning along the way.
+- **[Curo](https://github.com/savvyvagish/curo)**: ask your Mac how to do something, and it shows you where to click.
+- **[MetroCompanion](https://github.com/savvyvagish/MetroCompanion)**: keeps your next Delhi Metro stop in the Dynamic Island, so you don't have to count stations.
+- **[Altode](https://github.com/savvyvagish/Altode)**: tells you how high up you are, with a sky that changes as you climb.
+- **[Carbnr AI](https://github.com/savvyvagish/carbnr-AI)**: estimates a website's carbon footprint and suggests how to shrink it. [Try it](https://carbnrai.vercel.app)
+- **[TheNotepad](https://github.com/savvyvagish/TheNotepad)**: a plain black notepad for Mac, and not much else.
 
+Mostly Swift, TypeScript and Python. When I'm not building an app, I'm probably messing with Linux or a server.
 
-## Projects
+### Say hi
 
-- **TheNotepad**  
-  A minimalist desktop text editor built with Electron.
-
-- **Python Browser**  
-  A small experimental web browser built using Python.
-
-Most of my work is learning driven, small projects, setups, and experiments.
-
----
-
-## Connect
-
-- Instagram: https://instagram.com/savvyvagish
-- Mail: vagishshandilya@hotmail.com 
-
----
-
-Still learning. Still experimenting.
+[Instagram](https://instagram.com/savvyvagish) · [Email](mailto:vagishshandilya@hotmail.com)
