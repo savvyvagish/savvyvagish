@@ -1,4 +1,4 @@
-# Hi, I'm Vagish 💻
+# Hi,  I'm Vagish 💻
 
 I'm a CS student from Noida, class of '29. I like making small apps for problems I run into myself, and I learn most things by building them.
 
